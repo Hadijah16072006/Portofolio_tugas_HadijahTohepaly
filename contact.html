@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontak / Formulir Project</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="index.html">Beranda</a>
+        <a href="portofolio.html">Portofolio</a>
+        <a href="contact.html">Kontak</a>
+      </nav>
+    </header>
+
+    <section class="section">
+      <h2>Form Request Analisis Data</h2>
+      <form>
+        <label>Nama:</label>
+        <input type="text" name="nama" required />
+
+        <label>Email:</label>
+        <input type="email" name="email" required />
+
+        <label>Jenis Layanan:</label>
+        <select>
+          <option>Pembersihan Data (Data Cleaning)</option>
+          <option>Analisis Deskriptif</option>
+          <option>Prediksi & Machine Learning</option>
+          <option>Visualisasi Dashboard</option>
+        </select>
+
+        <label>Deskripsi Proyek:</label>
+        <textarea
+          rows="4"
+          placeholder="Tuliskan detail data yang ingin dianalisis..."
+        ></textarea>
+
+        <label>
+          <input type="checkbox" required /> Saya setuju untuk dihubungi terkait
+          proyek ini
+        </label>
+
+        <button type="submit">Kirim</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>
+        &copy; 2025 Hadijah Tohepaly |
+        <a href="https://itpln.ac.id" target="_blank">https://itpln.ac.id</a>
+      </p>
+    </footer>
+  </body>
+</html>

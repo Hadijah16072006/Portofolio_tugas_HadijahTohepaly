@@ -1,0 +1,118 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff;
+  color: #333;
+}
+
+header {
+  background-color: #f8b7d8;
+  padding: 15px 0;
+  text-align: center;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #e91e63;
+}
+
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+  background-color: #ffe3ec;
+}
+
+.hero img {
+  width: 150px;
+  border-radius: 50%;
+}
+
+.section {
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.progress {
+  background-color: #f1f1f1;
+  border-radius: 25px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.progress div {
+  height: 15px;
+  background-color: #e91e63;
+}
+
+footer {
+  background-color: #f8b7d8;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th,
+td {
+  border: 1px solid #f7c6d9;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #ffe3ec;
+}
+
+form {
+  max-width: 500px;
+  margin: auto;
+  background: #ffe3ec;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  background-color: #e91e63;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #d81b60;
+}
+
+@media (max-width: 600px) {
+  nav {
+    display: flex;
+    flex-direction: column;
+  }
+  nav a {
+    margin: 10px 0;
+  }
+}
